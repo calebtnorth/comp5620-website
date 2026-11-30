@@ -86,8 +86,8 @@
     #pub-body
     {
         /* Size and Position */
-        width: 100vw;
-        max-width: 100vw;
+        width: 100%;
+        max-width: 100%;
     }
 
 }
