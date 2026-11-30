@@ -60,7 +60,7 @@
 }
 #abstract-title
 {
-    font-size: 24px;
+    font-size: var(--font-size-large);
 }
 #abstract-status
 {
@@ -86,7 +86,7 @@
 .credential
 {
     /* Font Settings */
-    font-size: 14px;
+    font-size: var(--font-size-small);
     font-style: italic;
 }
 
@@ -159,7 +159,7 @@
     color: var(--fg);
 
     /* Font Settings */
-    font-size: 24px;
+    font-size: var(--font-size-large);
 }
 
 .news-entry
@@ -181,7 +181,7 @@
 
     /* Font Settings */
     text-decoration: none;
-    font-size: 14px;
+    font-size: var(--font-size-small);
 
     /* Animation */
     transition:
@@ -211,17 +211,26 @@
 
     #abstract
     {
+        /* Size and Position */
+        width: 100%;
         max-width: 100%;
+
+        /* Display */
         flex-direction: column !important;
     }
+
     #abstract-img
     {
+        /* Size and Position */
         height: 50%;
+
+        /* Display */
         padding-bottom: var(--page-vspacing);
     }
 
     #news-body
     {
+        /* Size and Position */
         max-width: 100%;
     }
 

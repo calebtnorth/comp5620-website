@@ -17,6 +17,11 @@
     /* Decoration Variables */
     --smoothing: 7.5px;
 
+    /* Font Settings */
+    --font-size-title: 48px;
+    --font-size-large: 24px;
+    --font-size_small: 14px;
+
     /* Timing Variables */
     --hover-ms: 100ms;
 
@@ -241,6 +246,7 @@ body
     #header
     {
         /* Size and Position */
+        width: 100vw;
         height: 7.5vh;
     }
 
