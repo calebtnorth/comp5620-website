@@ -170,5 +170,9 @@
         /* Display */
         display: block;
     }
+    #office-hours .day
+    {
+            width: 24px;
+    }
 
 }
