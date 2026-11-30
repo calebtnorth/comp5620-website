@@ -20,7 +20,7 @@
     /* Font Settings */
     --font-size-title: 48px;
     --font-size-large: 24px;
-    --font-size_small: 14px;
+    --font-size-small: 14px;
 
     /* Timing Variables */
     --hover-ms: 100ms;
@@ -252,7 +252,7 @@ body
         /* Font Settings */
         --font-size-title: 96px;
         --font-size-large: 96px;
-        --font-size_small: 48px;
+        --font-size-small: 48px;
     }
     #header
     {
