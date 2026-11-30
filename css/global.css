@@ -198,7 +198,7 @@ p
 {
     /* Size and Position */
     box-sizing: border-box;
-    width: 20%;
+    width: 100%;
     
     /* Display */
     display: flex;
