@@ -232,38 +232,55 @@ body
 }
 
 
+/* **************** */
+/* MOBILE OVERRIDES */
+/* **************** */
+
 @media screen and (aspect-ratio < 1.2) {
 
     #header
     {
+        /* Size and Position */
         height: 7.5vh;
     }
+
     #header-logo img 
     {
+        /* Size and Position */
         height: calc(100% * 0.8);
     }
 
     #header-user p
     {
+        /* Display */
         display: none;
     }
+
     #header-user img
     {
+        /* Size and Position */
         height: 80%;
     }
     
     #navbar-items
     {
-        flex-direction: column;
+        /* Size and Position */
         height: min-content;
+
+        /* Decoration */
         border: none;
+
+        /* Children */
+        flex-direction: column;
     }
 
     .navbar-item
     {
-        justify-content: left;
+        /* Display */
         padding: 1vw 5vw;
-    }
 
+        /* Children */
+        justify-content: left;
+    }
 
 }

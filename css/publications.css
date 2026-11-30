@@ -77,13 +77,15 @@
 }
 
 
-
-
+/* **************** */
+/* MOBILE OVERRIDES */
+/* **************** */
 
 @media screen and (aspect-ratio < 1.2) {
 
     #pub-body
     {
+        /* Size and Position */
         max-width: 100%;
     }
 

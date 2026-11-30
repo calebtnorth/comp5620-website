@@ -209,7 +209,6 @@
 
 @media screen and (aspect-ratio < 1.2) {
 
-    
     #abstract
     {
         max-width: 100%;
@@ -225,6 +224,5 @@
     {
         max-width: 100%;
     }
-
 
 }

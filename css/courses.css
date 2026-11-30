@@ -130,31 +130,42 @@
 }
 
 
-
+/* **************** */
+/* MOBILE OVERRIDES */
+/* **************** */
 
 @media screen and (aspect-ratio < 1.2) {
 
-
     #courses-body
     {
-        flex-direction: column-reverse;
+        /* Size and Position */
         max-width: 100%;
+        /* Display */
+        flex-direction: column-reverse;
     }
 
     #courses-list
     {
+        /* Size and Position */
         min-width: 100%;
     }
+
     #courses-title
     {
+        /* Display */
         padding-top: calc(var(--page-vspacing) / 2);
     }
 
     #office-hours
     {
-        position: initial;
+        /* Size and Position */
         width: auto;
+        position: initial;
+
         margin: calc(var(--page-vspacing) / 2) 0px;
+        
+        /* Display */
         display: block;
     }
+
 }
