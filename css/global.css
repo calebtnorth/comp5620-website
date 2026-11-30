@@ -251,8 +251,8 @@ body
 
         /* Font Settings */
         --font-size-title: 96px;
-        --font-size-large: 48px;
-        --font-size_small: 28px;
+        --font-size-large: 96px;
+        --font-size_small: 48px;
     }
     #header
     {
