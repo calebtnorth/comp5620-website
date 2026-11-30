@@ -139,7 +139,9 @@
     #courses-body
     {
         /* Size and Position */
-        max-width: 100%;
+        width: 100vw;
+        max-width: 100vw;
+
         /* Display */
         flex-direction: column-reverse;
     }
@@ -147,7 +149,8 @@
     #courses-list
     {
         /* Size and Position */
-        min-width: 100%;
+        width: 100vw;
+        min-width: 100vw;
     }
 
     #courses-title
