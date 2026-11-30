@@ -201,3 +201,30 @@
     text-align: justify;
     text-justify: distribute;
 }
+
+
+/* **************** */
+/* MOBILE OVERRIDES */
+/* **************** */
+
+@media screen and (aspect-ratio < 1.2) {
+
+    
+    #abstract
+    {
+        max-width: 100%;
+        flex-direction: column !important;
+    }
+    #abstract-img
+    {
+        height: 50%;
+        padding-bottom: var(--page-vspacing);
+    }
+
+    #news-body
+    {
+        max-width: 100%;
+    }
+
+
+}

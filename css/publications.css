@@ -75,3 +75,16 @@
     text-align: justify;
     text-justify: distribute;
 }
+
+
+
+
+
+@media screen and (aspect-ratio < 1.2) {
+
+    #pub-body
+    {
+        max-width: 100%;
+    }
+
+}

@@ -231,3 +231,39 @@ body
     color: var(--fg);
 }
 
+
+@media screen and (aspect-ratio < 1.2) {
+
+    #header
+    {
+        height: 7.5vh;
+    }
+    #header-logo img 
+    {
+        height: calc(100% * 0.8);
+    }
+
+    #header-user p
+    {
+        display: none;
+    }
+    #header-user img
+    {
+        height: 80%;
+    }
+    
+    #navbar-items
+    {
+        flex-direction: column;
+        height: min-content;
+        border: none;
+    }
+
+    .navbar-item
+    {
+        justify-content: left;
+        padding: 1vw 5vw;
+    }
+
+
+}
