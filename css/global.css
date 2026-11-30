@@ -243,6 +243,16 @@ body
 
 @media screen and (aspect-ratio < 1.2) {
 
+    *
+    {
+        /* Decoration Variables */
+        --smoothing: 15px;
+
+        /* Font Settings */
+        --font-size-title: 96px;
+        --font-size-large: 48px;
+        --font-size_small: 28px;
+    }
     #header
     {
         /* Size and Position */
