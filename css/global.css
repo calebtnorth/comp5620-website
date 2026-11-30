@@ -197,9 +197,8 @@ p
 .navbar-item
 {
     /* Size and Position */
-    box-sizing: content-box;
-    height: 100%;
-    width: 100%;
+    box-sizing: border-box;
+    width: 20%;
     
     /* Display */
     display: flex;
