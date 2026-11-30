@@ -39,12 +39,16 @@
 
 html
 {
+    /* Size and Position */
+    width: 100vw;
+
+    /* Display */
     overflow-x: hidden;
 }
 body
 {
     /* Size and Position */
-    width: 100vw;
+    width: 100%;
 
     /* Display */
     display: flex;
