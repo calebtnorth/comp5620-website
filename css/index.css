@@ -7,8 +7,7 @@
     /* Size and Position */
     box-sizing: border-box;
 
-    width: max-content;
-    max-width: var(--page-focus-width);
+    width: var(--page-focus-width);
 
     height: min-content;
 

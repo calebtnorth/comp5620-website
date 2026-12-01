@@ -35,6 +35,9 @@
 
 #courses-title
 {
+    /* Size and Position */
+    margin-top: var(--page-vspacing);
+    
     /* Decoration */
     color: var(--fg);
 
